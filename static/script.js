@@ -18,7 +18,7 @@ const views = {
 let questionsData = {};
 
 // Load questions from JSON file
-fetch('questions.json')
+fetch('static/questions.json')
     .then(response => response.json())
     .then(data => {
         questionsData = data;
