@@ -1,0 +1,99 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "title": "Health",
+      "question": "Good for my health?",
+      "elaboration": "Physical or mental wellbeing",
+      "impact": 2,
+      "positive": true,
+      "groups": ["simple", "mid", "important"]
+    },
+    {
+      "id": 2,
+      "title": "Time", 
+      "question": "Good use of time?",
+      "elaboration": "Productive or meaningful",
+      "impact": 2,
+      "positive": true,
+      "groups": ["simple", "mid", "important"]
+    },
+    {
+      "id": 3,
+      "title": "Money",
+      "question": "Financially wise?",
+      "elaboration": "Good value, within budget",
+      "impact": 2,
+      "positive": true,
+      "groups": ["simple", "mid", "important"]
+    },
+    {
+      "id": 4,
+      "title": "Happiness",
+      "question": "Brings real happiness?",
+      "elaboration": "Not just short-term pleasure",
+      "impact": 1,
+      "positive": true,
+      "groups": ["simple", "mid", "important"]
+    },
+    {
+      "id": 5, 
+      "title": "Future Me",
+      "question": "Future me will thank me?",
+      "elaboration": "Long-term benefits",
+      "impact": 2,
+      "positive": true,
+      "groups": ["mid", "important"]
+    },
+    {
+      "id": 6,
+      "title": "No Regrets",
+      "question": "No guilt or regrets?",
+      "elaboration": "Feel good about it later",
+      "impact": 2,
+      "positive": true,
+      "groups": ["simple", "mid", "important"]
+    },
+    {
+      "id": 7,
+      "title": "True to Self",
+      "question": "Matches who I want to be?",
+      "elaboration": "Aligns with values",
+      "impact": 2,
+      "positive": true,
+      "groups": ["important", "mid"]
+    },
+    {
+      "id": 8,
+      "title": "Less Stress",
+      "question": "Reduces my stress?",
+      "elaboration": "Not adding mental load",
+      "impact": 2,
+      "positive": true,
+      "groups": ["mid", "important"]
+    },
+    {
+      "id": 9,
+      "title": "Clear Mind",
+      "question": "Thinking clearly about this?",
+      "elaboration": "Not emotional decision",
+      "impact": 2,
+      "positive": true,
+      "groups": ["mid", "important"]
+    },
+    {
+      "id": 10,
+      "title": "Learn & Grow",
+      "question": "Learn something new?",
+      "elaboration": "Personal growth",
+      "impact": 2,
+      "positive": true,
+      "groups": ["important", "mid"]
+    }
+  ],
+  "groups": {
+    "simple": [1, 2, 3, 4, 6],
+    "mid": [1, 2, 3, 4, 5, 6, 7, 8, 9],
+    "important": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  }
+}
